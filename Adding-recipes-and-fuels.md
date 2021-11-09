@@ -1,5 +1,46 @@
 # Creating a recipe  
-WIP
+When creating an Alloy Forge recipe you want to use the `alloy_forgery:forging` type.
+Here is an example of a recipe:  
+```JSON
+{
+  "type": "alloy_forgery:forging",
+  "inputs": [
+    {
+      "tag": "minecraft:copper_ores"
+    }
+  ],
+  "output": {
+    "id": "minecraft:copper_ingot",
+    "count": 3
+  },
+  "overrides": {
+    "2": {
+      "id": "minecraft:copper_ingot",
+      "count": 4
+    },
+    "3+": {
+      "id": "minecraft:copper_ingot",
+      "count": 5
+    }
+  },
+  "min_forge_tier": 1,
+  "fuel_per_tick": 5
+}
+```
+Here is what each of the objects do:
+* `inputs` - Array of the ingredients, shapeless (order does not matter)
+  * Accepts item ID or tag.
+  * Can hold up to 10 items.
+* `output` - Output item
+  * `id` - The ID of the item.
+  * `count` - The amount of the item.
+* `overrides` - Overrides allow changing the output item depending on the tier of the Forge. Accepted formatting:
+  * "2" - The override applies only to tier 2.
+  * "3+" - The override applies to tier 3, and anything above it.
+  * "2 to 5" - The override only applies to the specified range of tiers, in this case from tier 2 to tier 5.
+* `min_forge_tier` - The minimum Forge tier required to use this recipe.
+* `fuel_per_tick` - The fuel consumed by the Forge per tick. One bucket of lava is 24000 fuel.
+
 
 # Adding new fuels  
 WIP
