@@ -44,8 +44,9 @@ Here is what each of the objects do:
 
 # Adding new fuels  
 Alloy Forgery loads fuel from a specific folder in data.   
-The path is `data/alloy_forgery/alloy_forge_fuels`, and in here you put your fuel definition.  
+The path is `data/namespace/alloy_forge_fuels`, and in here you put your fuel definition.  
 A fuel file does not require a specific name, and can hold multiple different fuels.  
+Currently we only support items for fuels, tags are not accepted.  
 An example is provided below:  
 ```JSON
 {
