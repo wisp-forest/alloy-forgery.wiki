@@ -43,4 +43,35 @@ Here is what each of the objects do:
 
 
 # Adding new fuels  
-WIP
+Alloy Forgery loads fuel from a specific folder in data.   
+The path is `data/alloy_forgery/alloy_forge_fuels`, and in here you put your fuel definition.  
+A fuel file does not require a specific name, and can hold multiple different fuels.  
+An example is provided below:  
+```JSON
+{
+  "fuels": [
+    {
+      "item": "minecraft:lava_bucket",
+      "return_item": "minecraft:bucket",
+      "fuel": 24000
+    },
+    {
+      "item": "minecraft:coal",
+      "fuel": 1000
+    },
+    {
+      "item": "minecraft:charcoal",
+      "fuel": 1000
+    },
+    {
+      "item": "minecraft:blaze_rod",
+      "fuel": 2000
+    },
+    {
+      "item": "minecraft:coal_block",
+      "fuel": 9000
+    }
+  ]
+}
+```  
+The special field `return_item` is optional, and is intended for when you want to do something similar to returning an empty bucket after using a lava bucket with the forge.
