@@ -1,6 +1,6 @@
 # Building a Forge
 You can currently make an Alloy Forge out of 5 materials: Bricks, Stone Bricks, Blackstone, Deepslate, and End Stone.  
-Alloy Forges are dynamically generated. You can add more of these through data, which is explained in [WIP, INSERT PAGE HERE]  
+Alloy Forges are dynamically generated. You can add more of these through data, which is explained [on this page.](https://github.com/LordDeatHunter/Alloy-Forgery/wiki/Defining-a-Forge)
 
 The basic shape of a forge looks like this:  
 ![](https://media.discordapp.net/attachments/857970721166065674/862724462436810792/forges_fat.png)  
@@ -29,7 +29,7 @@ A forge can by default be fueled by vanilla materials. Currently they accept the
 * Blaze Rods 
 * Lava Bucket
 
-For more information on how to add recipes and fuels, see [WIP, INSERT PAGE(S) HERE]  
+For more information on how to add recipes and fuels, [go to this page.](https://github.com/LordDeatHunter/Alloy-Forgery/wiki/Adding-recipes-and-fuels)  
 
 ## Automation  
 As of Alloy Forgery 2.0.0 automation has been improved. You can now finally use hoppers to automate alloy forging.
