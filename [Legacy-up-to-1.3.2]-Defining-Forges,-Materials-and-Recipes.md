@@ -1,5 +1,8 @@
-This tutorial explains how to define an Alloy Forge using the old config system. A tutorial on how to do this through data for 2.0.0+ is available here [WIP, INSERT LINK HERE!]  
-For this tutorial we assume you know how to define objects using JSON, which is what vanilla Minecraft uses for recipes. Using a JSON checker such as JSONLint is very helpful in checking where you have made any errors.  
+This tutorial explains how to define an Alloy Forge using the old config system.  
+A tutorial on how to do this through data for 2.0.0+ is available on this wiki. Please check it out from the [home page.] (https://github.com/LordDeatHunter/Alloy-Forgery/wiki)   
+
+For this tutorial we assume you know how to define objects using JSON, which is what vanilla Minecraft uses for recipes.  
+Using a JSON checker such as JSONLint is very helpful in checking where you have made any errors.  
 **IMPORTANT!** You must set the "replace_configs_with_default" option in the main `config.json` file to **FALSE**, or the configs will be deleted upon loading Fabric. 
 ## Material System
 Alloy Forgery provides a material system. You can define a material in the `material_worth.json` file. These let you use regular strings for defining recipes. You can put define both items and tags under a material.
