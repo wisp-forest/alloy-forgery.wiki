@@ -1,5 +1,6 @@
 # Creating a recipe  
-When creating an Alloy Forge recipe you want to use the `alloy_forgery:forging` type.
+When creating an Alloy Forge recipe you want to use the `alloy_forgery:forging` type.  
+The recipe can be placed anywhere under `data/namespace/recipes` in your data.  
 Here is an example of a recipe:  
 ```JSON
 {
