@@ -3,7 +3,7 @@ You can currently make an Alloy Forge out of 5 materials: Bricks, Stone Bricks, 
 Alloy Forges are dynamically generated. You can add more of these through data, which is explained [on this page.](https://github.com/LordDeatHunter/Alloy-Forgery/wiki/Defining-a-Forge)
 
 The basic shape of a forge looks like this:  
-![](https://media.discordapp.net/attachments/857970721166065674/862724462436810792/forges_fat.png)  
+![](https://media.discordapp.net/attachments/857970721166065674/862773652290273280/forge_layer_by_layer.png)  
 
 It has a 3x3 bottom, and is shaped like a chimney. You can put more blocks around it, even covering the top.  
 _The glass is there to show the basic shape, it is not part of any default forges._
