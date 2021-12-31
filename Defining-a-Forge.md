@@ -1,5 +1,12 @@
 # Where do I define it?  
-WIP  
+When Alloy Forgery is loaded for the first time it generates a folder in the `.minecraft` directory, which is called `moddata`.  
+Under the `moddata` folder you can create new forges, and override existing ones.  
+An example would be overriding the deepslate forge. For this we would create enough folders so that we can go into `moddata/alloy_forgery/alloy_forges`, and create a new `deepslate_bricks_forge.json` file.  
+This new file *will override* the existing deepslate bricks forge, allowing us to change it.  
+
+For creating new forges simply create your own data folder.  
+An example would be `moddata/custom_content/alloy_forges`, with a new `bedrock_forge.json` file inside.  
+
 # Defining the forge 
 An example is provided below: 
 ```JSON
