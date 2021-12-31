@@ -6,5 +6,5 @@ This wiki is under construction, but when finished it will contain:
 * A tutorial on how to build a Forge in-game ✔
 * How to use the Forge feat. Hoppers ✔
   * Should add a thing explaining how the Forge outputs a redstone signal w/ comparator.
-* Data tutorial - Defining a new Forge ❌
+* Data tutorial - Defining a new Forge ✔
 * Data tutorial - Adding recipes and fuels ✔
