@@ -34,4 +34,9 @@ For more information on how to add recipes and fuels, [go to this page.](https:/
 ## Automation  
 As of Alloy Forgery 2.0.0 automation has been improved. You can now finally use hoppers to automate alloy forging.
 ![](https://media.discordapp.net/attachments/857970721166065674/862728055248388117/af_hoppers.png)  
-**NOTE** *- You can also use a Hopper Minecart instead of a regular hopper. Modded transfer methods might not be supported.*
+**NOTE** *- You can also use a Hopper Minecart instead of a regular hopper. Modded transfer methods might not be supported.*  
+
+---
+As of Alloy Forgery 2.0.8 hoppers will automatically stop inserting items when it is forging. In larger contraptions, or older versions of the mod, you might want to use redstone in order to automate them more effectively.  
+![An image showing a comparator outputting a signal from a Forge Controller block into a redstone lamp.](https://cdn.discordapp.com/attachments/857970721166065674/926466682023710740/forge_comparator_example.png)  
+For this you can use a comparator on the Forge Controller. It even supports putting the comparator ***inside*** the Forge.  
