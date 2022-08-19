@@ -86,9 +86,12 @@ Here is a example recipe below:
   "fuel_per_tick": 5
 }
 ```
-* `priority` - Array of the item's 
-  * For each item, it will be checked for within the Item Registry and If found it will be used as the output.
-  * If no item was found from the list but the tag contains a entry, it will randomly grab a given entry from the tag
+* `output` - Output item
+  * `priority` - Array of the item's 
+    * For each item, it will be checked for within the Item Registry and If found it will be used as the output.
+    * If no item was found from the list but the tag contains a entry, it will randomly grab a given entry from the tag
+  * `default` - Default tag in which to grab from if none of the priority items are found
+  * `count` - The amount of the item.
 * `overrides` - Will function similarity but the output will automatically be grabbed when the priority output is made
 
 # Adding new fuels  
