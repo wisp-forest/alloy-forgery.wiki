@@ -1,7 +1,8 @@
-# Creating a recipe  
+# Creating a recipe
 When creating an Alloy Forge recipe you want to use the `alloy_forgery:forging` type.  
 The recipe can be placed anywhere under `data/namespace/recipes` in your data.  
 Here is an example of a recipe:  
+
 ```JSON
 {
   "type": "alloy_forgery:forging",
@@ -28,9 +29,11 @@ Here is an example of a recipe:
   "fuel_per_tick": 5
 }
 ```
+
 Here is what each of the objects do:
 * `inputs` - Array of the ingredients, shapeless (order does not matter)
   * Accepts item ID or tag.
+  * `count` can be added for custom stack counts. [**Version 2.0.16**]
   * Can hold up to 10 items.
 * `output` - Output item
   * `id` - The ID of the item.
@@ -42,6 +45,51 @@ Here is what each of the objects do:
 * `min_forge_tier` - The minimum Forge tier required to use this recipe.
 * `fuel_per_tick` - The fuel consumed by the Forge per tick. One bucket of lava is 24000 fuel.
 
+### Tagged Output
+Since Version 2.0.16, tagged output was added to support modded materials without depending on any mod for the material output.
+
+Here is a example recipe below:
+
+```JSON
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:item_tags_populated",
+      "values": [
+        "c:raw_lead_ores",
+        "c:lead_ingots"
+      ]
+    }
+  ],
+  "type": "alloy_forgery:forging",
+  "inputs": [
+    {
+      "tag": "c:raw_lead_ores",
+      "count": 2
+    }
+  ],
+  "output": {
+    "priority": [
+      "techreborn:lead_ingot",
+      "indrev:lead_ingot",
+      "modern_industrialization:lead_ingot"
+    ],
+    "default": "c:lead_ingots",
+    "count": 3
+  },
+  "overrides": {
+    "2+": {
+      "count": 4
+    }
+  },
+  "min_forge_tier": 1,
+  "fuel_per_tick": 5
+}
+```
+* `priority` - Array of the item's 
+  * For each item, it will be checked for within the Item Registry and If found it will be used as the output.
+  * If no item was found from the list but the tag contains a entry, it will randomly grab a given entry from the tag
+* `overrides` - Will function similarity but the output will automatically be grabbed when the priority output is made
 
 # Adding new fuels  
 Alloy Forgery loads fuel from a specific folder in data.   
@@ -77,3 +125,4 @@ An example is provided below:
 }
 ```  
 The special field `return_item` is optional, and is intended for when you want to do something similar to returning an empty bucket after using a lava bucket with the forge.
+
