@@ -86,6 +86,7 @@ Here is a example recipe below:
   "fuel_per_tick": 5
 }
 ```
+Here is what each of the new objects do:
 * `output` - Output item
   * `priority` - Array of the item's 
     * For each item, it will be checked for within the Item Registry and If found it will be used as the output.
