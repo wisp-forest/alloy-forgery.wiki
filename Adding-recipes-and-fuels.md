@@ -45,7 +45,7 @@ Here is what each of the objects do:
 * `min_forge_tier` - The minimum Forge tier required to use this recipe.
 * `fuel_per_tick` - The fuel consumed by the Forge per tick. One bucket of lava is 24000 fuel.
 
-## Remainders
+## Recipe Remainders
 Due to Vanilla's very Generic Recipe Remainders, Alloy Forges Implementation involves using owo's Recipe Specific Remainders (Version 8.0 or up) and a internal system for defining Remainders only for Alloy Forgery Recipes.
 
 A example for Global Alloy Forgery Remainders is below:
