@@ -45,7 +45,26 @@ Here is what each of the objects do:
 * `min_forge_tier` - The minimum Forge tier required to use this recipe.
 * `fuel_per_tick` - The fuel consumed by the Forge per tick. One bucket of lava is 24000 fuel.
 
-### Tagged Output
+## Remainders
+Due to Vanilla's very Generic Recipe Remainders, Alloy Forges Implementation involves using owo's Recipe Specific Remainders (Version 8.0 or up) and a internal system for defining Remainders only for Alloy Forgery Recipes.
+
+A example for Global Alloy Forgery Remainders is below:
+```json
+{
+  "remainders": {
+    "minecraft:iron_ore": {
+      "item": "minecraft:iron_ore",
+      "count": 4
+    },
+    "minecraft:copper_ore": "minecraft:sand",
+  }
+}
+```
+
+The Initial Item is what is being checked for and the next item is what will be returned when crafting finishes.
+* `count` can be added for custom stack counts.
+
+## Tagged Output
 Since Version 2.0.16, tagged output was added to support modded materials without depending on any mod for the material output.
 
 Here is a example recipe below:
