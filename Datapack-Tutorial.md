@@ -95,7 +95,12 @@ Now we can add something to the pack which could be useful. Considering we are m
 
 ## Creating a tag
 We start by creating a new folder inside `data`, which determines the namespace for the pack. We will choose `based_tutorial` for this.  
-Then we create a `tags` folder. Since Minecraft separates block and item tags we will create an `items` folder.  
+Then we create a `tags` folder.  
+As of the later version of Minecraft you can create tags out of almost anything. Biomes, Entity Types, Blocks, Items, you name it.   
+How datapacks load tags is dependent on the subfolders inside the tag folder.  
+If you are creating an item tag **you must place the tag under a `/tags/items/` folder**, or it will not register it.  
+
+Since Minecraft separates block and item tags we will create an `items` folder and place our tag there.  
 
 **NOTE!** Mixing blocks and items in an item tag is fine, but doing it in a block tag will fail.
 
@@ -115,7 +120,7 @@ The `replace` boolean here decides if the tag should be overwritten.
 By default this should be false. The reason being that other mods/datapacks may want to be able to add new values to this tag.  
 The `values` field is an array, and contains all the blocks or items you want in the tag.  
 
-**NOTE!** If you create a tag with the *same* namespace and path of another tag (I.E: minecraft:gold_ores) you can add to it or overwrite it by setting replace to false or true.   
+**NOTE!** If you create a tag with the *same* namespace and path of another tag (I.E: minecraft:gold_ores) you can add to it or overwrite with the replace boolean. This also works for recipes!    
 
 We can now test to see if this tag exists in the game. We will use `/reload` to reload the datapack, and then we will use the `/clear` command, which supports removing tags from your inventory!  
 
