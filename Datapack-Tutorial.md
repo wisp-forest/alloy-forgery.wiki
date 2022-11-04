@@ -27,7 +27,10 @@ You can still load outdated packs, but the game warns you about loading them.
 
 To create this file you can simply save/edit a text file with the .mcmeta extension.  
 
-Currently for 1.17+ the pack format is `7`.  
+Currently for 1.19+ the pack format is `10`.  
+For 1.18.2 its `9`, for 1.18 to 1.18.1 its `8`,  
+and for the 1.17 versions its `7`.  
+
 For future versions of Minecraft this can change, and the best page to find the latest number is on the [Minecraft Wiki.](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_resource_pack#Formatting_pack.mcmeta)  
 
 *If you are struggling with creating the file, you can simply copy a mcmeta from ANY datapack. It's not stealing.* 
