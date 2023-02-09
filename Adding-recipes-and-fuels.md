@@ -33,7 +33,7 @@ Here is an example of a recipe:
 Here is what each of the objects do:
 * `inputs` - Array of the ingredients, shapeless (order does not matter)
   * Accepts item ID or tag.
-  * `count` can be added for custom stack counts. [**Version 2.0.16**]
+  * `count` can be added for custom stack counts [**Version 2.0.16 and above**].
   * Can hold up to 10 items.
 * `output` - Output item
   * `id` - The ID of the item.
@@ -45,8 +45,8 @@ Here is what each of the objects do:
 * `min_forge_tier` - The minimum Forge tier required to use this recipe.
 * `fuel_per_tick` - The fuel consumed by the Forge per tick. One bucket of lava is 24000 fuel.
 
-## Recipe Remainders [Version: 2.0.17 or up]
-Due to Vanilla's very Generic Recipe Remainders, Alloy Forges Implementation involves using owo's Recipe Specific Remainders (Version 8.0 or up) and a internal system for defining Remainders only for Alloy Forgery Recipes.
+## Recipe Remainders [Version 2.0.17+, requires owo-lib 0.8.0+]
+Due to Vanilla's very generic Recipe Remainders, you can use owo's Recipe Specific Remainders instead, allowing for fully customizable recipe remainders.
 
 A example for Global Alloy Forgery Remainders is below:
 ```json
@@ -61,13 +61,20 @@ A example for Global Alloy Forgery Remainders is below:
 }
 ```
 
-The Initial Item is what is being checked for and the next item is what will be returned when crafting finishes.
-* `count` can be added for custom stack counts.
+In the upper example you can declare a map of your item to an object. 
 
-## Tagged Output
-Since Version 2.0.16, tagged output was added to support modded materials without depending on any mod for the material output.
+The initial Item ID here is the input to be replaced. Supported settings:
+* `item` - The ID of the returned item. 
+* `count` - Custom stack counts (optional)
 
-Here is a example recipe below:
+In the lower example, the initial item (copper ore) is what is being checked for, and the second item (sand) is returned once the recipe completes.
+
+## Tagged Output [Version 2.0.16+]
+You can provide your Alloy Forge recipes with tagged outputs.
+
+The benefit of using these is that you can determine priority on a mod basis, allowing you to specifically output a preferred mods material, without it needing to be present. 
+
+See the provided example below:
 
 ```JSON
 {
@@ -107,12 +114,14 @@ Here is a example recipe below:
 ```
 Here is what each of the new objects do:
 * `output` - Output item
-  * `priority` - Array of the item's 
-    * For each item, it will be checked for within the Item Registry and If found it will be used as the output.
-    * If no item was found from the list but the tag contains a entry, it will randomly grab a given entry from the tag
+  * `priority` - Array of the items to prioritize 
+    * For each item, it will be checked if it exists, and if found it will be used as the output.
+    * If the item at the top of the array does not exist, it will simply check the next item. 
+    * If no item was found from the array, but the tag has any entries, it will default to grabbing from the default tag
   * `default` - Default tag in which to grab from if none of the priority items are found
+    * Unless you change the tags contents, it should always be the same item output each time
   * `count` - The amount of the item.
-* `overrides` - Will function similarity but the output will automatically be grabbed when the priority output is made
+* `overrides` - Functions the same as [overrides](#creating-a-recipe), although the output is automatically obtained from the above options
 
 # Adding new fuels  
 Alloy Forgery loads fuel from a specific folder in data.   
