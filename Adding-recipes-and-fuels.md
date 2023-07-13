@@ -49,13 +49,16 @@ Here is what each of the objects do:
 Due to Vanilla's very generic Recipe Remainders, you can use owo's Recipe Specific Remainders instead, allowing for fully customizable recipe remainders.
 
 A example for Global Alloy Forgery Remainders is below:
-```json
+```json5
 {
   "remainders": {
+    // Count is supported
     "minecraft:iron_ore": {
-      "item": "minecraft:iron_ore",
+      "item": "minecraft:cobblestone",
       "count": 4
     },
+
+    // Turn copper in input to sand
     "minecraft:copper_ore": "minecraft:sand",
   }
 }
