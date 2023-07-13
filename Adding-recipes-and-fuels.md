@@ -45,7 +45,9 @@ Here is what each of the objects do:
 * `min_forge_tier` - The minimum Forge tier required to use this recipe.
 * `fuel_per_tick` - The fuel consumed by the Forge per tick. One bucket of lava is 24000 fuel.
 
-## Recipe Remainders [Version 2.0.17+, requires owo-lib 0.8.0+]
+## Recipe Remainders
+**Supported as of version 2.0.17+, requires owo-lib 0.8.0+**
+
 Due to Vanilla's very generic Recipe Remainders, you can use owo's Recipe Specific Remainders instead, allowing for fully customizable recipe remainders.
 
 A example for Global Alloy Forgery Remainders is below:
@@ -72,7 +74,9 @@ The initial Item ID here is the input to be replaced. Supported settings:
 
 In the lower example, the initial item (copper ore) is what is being checked for, and the second item (sand) is returned once the recipe completes.
 
-## Tagged Output [Version 2.0.16+]
+## Tagged Output
+**Supported as of version 2.0.16+**
+
 You can provide your Alloy Forge recipes with tagged outputs.
 
 The benefit of using these is that you can determine priority on a mod basis, allowing you to specifically output a preferred mods material, without it needing to be present. 
