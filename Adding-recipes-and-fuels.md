@@ -48,7 +48,7 @@ Here is what each of the objects do:
 ## Recipe Remainders
 **Supported as of version 2.0.17+, requires owo-lib 0.8.0+**
 
-Due to Vanilla's very generic Recipe Remainders, you can use owo's Recipe Specific Remainders instead, allowing for fully customizable recipe remainders.
+Due to Vanilla's very generic Recipe Remainders, you can use owo's [Recipe Specific Remainders]() instead, allowing for fully customizable recipe remainders, or use the built-in Global Remainer System loaded thru the `data/{your_mod_id_here}/forge_remainder` folder.
 
 A example for Global Alloy Forgery Remainders is below:
 ```json5
