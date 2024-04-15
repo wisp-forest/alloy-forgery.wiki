@@ -1,5 +1,9 @@
-# Welcome to the Alloy-Forgery wiki!
+# OUTDATED!!!
 
+**Please go to https://docs.wispforest.io/alloy-forgery/home/ for up-to-date information about AF**
+
+
+***
 Alloy Forgery is a mod all about forging metals. 
 
 If you are a player looking for info on how to make an Alloy Forge, see the ["Building a Forge"](./Building-a-Forge) section. We recommend a mod like Roughly Enough Items or EMI to view alloy recipes. 
